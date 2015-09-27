@@ -7,11 +7,11 @@ Non Access Modifier
 
 Java language has four access modifier to control access levels for classes, variable methods and constructor.
 
-#  Default : Default has scope only inside the same package
-#  Public : Public scope is visible everywhere
-#  Protected : Protected has scope within the package and all sub classes
-#  Private : Private has scope only within the classes
-##  2) Non-access Modifier:
+Default : Default has scope only inside the same package
+  Public : Public scope is visible everywhere
+  Protected : Protected has scope within the package and all sub classes
+  Private : Private has scope only within the classes
+#   2) Non-access Modifier:
 
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties.Types of Non-access modifiers are,
 
