@@ -15,11 +15,11 @@ Default : Default has scope only inside the same package
 
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties.Types of Non-access modifiers are,
 
-# Final:Modifier is used to declare a field as final i.e. it prevents its content from being modified. Final field must be initialized when it is declared.
-# Static:Modifiers are used to create class variable and class methods which can be accessed without instance of a class.
-# Synchronized:When a method is synchronized it can be accessed by only one thread at a time.
-# Volatile:Volatile modifier tells the compiler that the volatile variable can be changed unexpectedly by other parts of your program.
-Q1: What is construtor? 
+Final:Modifier is used to declare a field as final i.e. it prevents its content from being modified. Final field must be initialized when it is declared.
+ Static:Modifiers are used to create class variable and class methods which can be accessed without instance of a class.
+ Synchronized:When a method is synchronized it can be accessed by only one thread at a time.
+ Volatile:Volatile modifier tells the compiler that the volatile variable can be changed unexpectedly by other parts of your program.
+## Q1: What is construtor? 
 Constructor in java is a special type of method that is used to initialize the object.
 
 Java constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor.
